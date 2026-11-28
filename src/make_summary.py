@@ -1,5 +1,5 @@
 import json, csv, glob, collections
-R='results/e_minus_1/'
+R='results/mutation_oracle/'
 A=json.load(open(R+'auto_checks.json')); V=json.load(open(R+'agent_verification.json')); M=json.load(open(R+'map_check_agreement.json')); E=json.load(open(R+'export_stats.json'))
 nlogs=len(glob.glob('./data/p2_cache/tables/*.pkl'))
 rows=list(csv.DictReader(open(R+'verify_100/verify_sheet.csv')))

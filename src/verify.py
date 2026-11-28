@@ -8,7 +8,7 @@ import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from av2.utils.io import read_city_SE3_ego
 from scipy.spatial.transform import Rotation as R
 random.seed(2)
-OUT=Path('results/e_minus_1'); LOGS=Path('./data/p2_sm_logs/val'); AV2=Path('./data/av2_val')
+OUT=Path('results/mutation_oracle'); LOGS=Path('./data/p2_sm_logs/val'); AV2=Path('./data/av2_val')
 T=json.load(open(OUT/'triplets_1000.json'))
 FAMS=['relational','directional','agent_class','state','compositional']
 _TR={}
