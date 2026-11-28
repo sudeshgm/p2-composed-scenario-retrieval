@@ -6,7 +6,7 @@ sys.path.insert(0,os.path.dirname(__file__))
 import generate as G, plain as L
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 random.seed(1)
-OUT=Path('results/e_minus_1')
+OUT=Path('results/mutation_oracle')
 G.load()
 C=pickle.load(open('./data/p2_cache/cands.pkl','rb'))['cands']
 FAMS=['relational','directional','agent_class','state','compositional']

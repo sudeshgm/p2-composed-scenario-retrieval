@@ -4,7 +4,7 @@ import pickle, json, random, itertools, collections, sys
 from pathlib import Path
 import numpy as np
 random.seed(0)
-TAB=Path('./data/p2_cache/tables'); OUT=Path('results/e_minus_1'); OUT.mkdir(parents=True,exist_ok=True)
+TAB=Path('./data/p2_cache/tables'); OUT=Path('results/mutation_oracle'); OUT.mkdir(parents=True,exist_ok=True)
 GROUPS={  # name -> (RefAV categories, noun)
  'VEHICLE':(["EGO_VEHICLE","ARTICULATED_BUS","BOX_TRUCK","BUS","LARGE_VEHICLE","MOTORCYCLE","RAILED_VEHICLE","REGULAR_VEHICLE","SCHOOL_BUS","TRUCK","TRUCK_CAB"],'vehicle'),
  'CAR':(['REGULAR_VEHICLE'],'car'),
